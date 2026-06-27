@@ -72,12 +72,6 @@ The 1% dev fee is **hardcoded in the Solidity contract** — it cannot be bypass
 - **Token taxes** — some tokens take fees on transfers
 - **PvP** — you're competing with other MEV searchers
 
-## Support
-
-If you find this tool useful, consider supporting the project:
-
-- 🌿 **Grass** — Earn passive income by sharing unused bandwidth: [Register here](https://app.grass.io/register?referralCode=WeMGAjVJGpVUO5U)
-
 ## Requirements
 
 - Python 3.10+
@@ -86,3 +80,4 @@ If you find this tool useful, consider supporting the project:
 ## License
 
 MIT
+
